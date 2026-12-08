@@ -1,0 +1,77 @@
+/* Thiết lập chung cho toàn trang */
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    padding: 20px;
+    color: #000000;
+}
+
+/* Khung bao ngoài giúp căn giữa nội dung trang */
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề chính của công ty */
+h1 {
+    color: #C2185B;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 22px 0;
+}
+
+/* Bố cục lưới 2 cột (Cột trái 220px, cột phải chiếm phần còn lại) */
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* Căn chỉnh hình ảnh trong cột trái */
+.cot-trai img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Nhãn tiêu đề cho từng mục (1. Giới thiệu, 2. Liên hệ) */
+.nhan-muc {
+    background-color: #FFC0CB;
+    color: #000000;
+    font-weight: bold;
+    font-size: 16px;
+    display: inline-block;
+    padding: 4px 10px;
+    margin: 0 0 10px 0;
+}
+
+/* Định dạng chung cho danh sách */
+ul {
+    margin-top: 0;
+    margin-bottom: 18px;
+    padding-left: 25px;
+    line-height: 1.9;
+}
+
+/* Danh sách mục 1: Ký hiệu đầu dòng hình vuông đặc */
+.ds-vuong {
+    list-style-type: square;
+}
+
+/* Danh sách mục 2: Ký hiệu đầu dòng hình tròn rỗng */
+.ds-tron {
+    list-style-type: circle;
+}
+
+/* Dòng bản quyền ở cuối cột phải */
+.ban-quyen {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.ban-quyen a {
+    color: #0000EE;
+    text-decoration: underline;
+}
