@@ -1,11 +1,10 @@
 :root {
   --xanh: #1686c1;
-  --xanh-dam: #0b3c68;
-  --xanh-nhat: #eaf6fd;
-  --vien: #d5e6f0;
-  --nen: #eef2f5;
+  --vien: #9fd3ef;
+  --nen: #eef3f8;
   --trang: #ffffff;
-  --chu: #23313a;
+  --chu: #5b6871;
+  --xam-nhat: #8a949c;
 }
 
 * {
@@ -27,24 +26,23 @@ body {
 
 .trang {
   max-width: 960px;
-  margin: 0 auto;
-  padding: 18px 16px 30px;
+  margin: 18px auto;
+  padding: 12px 18px 24px;
+  background-color: var(--trang);
+  border: 1px solid var(--vien);
 }
 
 /* ---- Tiêu đề trang ---- */
 .tieu-de {
-  background-color: var(--trang);
-  border: 2px solid #9fd3ef;
-  border-radius: 6px;
-  padding: 16px 12px;
-  text-align: center;
+  border: 1px solid var(--vien);
+  padding: 10px 14px;
 }
 
 .tieu-de h1 {
   margin: 0;
-  color: var(--xanh-dam);
-  font-size: 1.9rem;
-  letter-spacing: 0.5px;
+  color: var(--xanh);
+  font-size: 1.5rem;
+  font-style: italic;
 }
 
 /* ---- Bố cục 2 cột ---- */
@@ -53,66 +51,54 @@ body {
   grid-template-columns: 210px 1fr;
   gap: 20px;
   align-items: start;
-  margin-top: 18px;
+  margin-top: 14px;
 }
 
 /* ---- Cột chuyên mục ---- */
 .chuyen-muc h2 {
-  margin: 0;
-  background-color: var(--xanh);
-  color: var(--trang);
-  font-size: 0.95rem;
-  letter-spacing: 1px;
-  padding: 8px 10px;
+  margin: 0 0 8px;
+  color: var(--xam-nhat);
+  font-size: 0.72rem;
+  font-weight: normal;
+  letter-spacing: 2px;
 }
 
 .chuyen-muc ul {
   list-style: none;
   margin: 0;
   padding: 0;
-  background-color: var(--trang);
-  border: 1px solid var(--vien);
-  border-top: none;
-}
-
-.chuyen-muc li + li {
-  border-top: 1px solid var(--vien);
 }
 
 .chuyen-muc a {
   display: block;
-  padding: 9px 10px;
-  color: var(--xanh-dam);
+  padding: 4px 0;
+  color: var(--xanh);
   font-size: 0.95rem;
   text-decoration: none;
 }
 
 .chuyen-muc a:hover {
-  background-color: var(--xanh-nhat);
-  color: var(--xanh);
+  text-decoration: underline;
 }
 
 /* ---- Nội dung chính ---- */
 .noi-dung section {
-  margin-bottom: 24px;
+  margin-bottom: 18px;
 }
 
 .noi-dung section h2 {
-  margin: 0 0 10px;
+  margin: 0 0 6px;
   background-color: var(--xanh);
   color: var(--trang);
-  font-size: 1.05rem;
-  padding: 8px 12px;
+  font-size: 0.95rem;
+  padding: 6px 10px;
+  border-radius: 2px;
 }
 
 .bai-viet {
   display: flex;
   gap: 16px;
-  background-color: var(--trang);
-  border: 1px solid var(--vien);
-  border-radius: 4px;
-  padding: 14px;
-  margin-bottom: 12px;
+  padding: 10px 0 18px;
 }
 
 .than-bai {
@@ -121,18 +107,16 @@ body {
 }
 
 .bai-viet h3 {
-  margin: 0 0 8px;
-  color: var(--xanh-dam);
-  font-size: 1.05rem;
+  margin: 0 0 5px;
+  color: var(--xanh);
+  font-size: 1rem;
 }
 
 .bai-viet p {
-  margin: 0 0 8px;
-  text-align: justify;
-}
-
-.bai-viet p:last-child {
-  margin-bottom: 0;
+  margin: 0;
+  color: var(--chu);
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .bai-viet img {
@@ -140,20 +124,17 @@ body {
   width: 140px;
   height: auto;
   align-self: flex-start;
-  border: 1px solid var(--vien);
-  border-radius: 4px;
 }
 
 /* ---- Liên kết về đầu trang ---- */
 .ve-dau-trang {
-  margin: 6px 0 0;
+  margin: 0 0 10px;
   text-align: right;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
 }
 
 .ve-dau-trang a {
   color: var(--xanh);
-  font-weight: bold;
   text-decoration: none;
 }
 
@@ -164,11 +145,13 @@ body {
 /* ---- Giao diện di động ---- */
 @media (max-width: 600px) {
   .trang {
-    padding: 12px 10px 24px;
+    margin: 0;
+    border: none;
+    padding: 12px 10px 20px;
   }
 
   .tieu-de h1 {
-    font-size: 1.35rem;
+    font-size: 1.25rem;
   }
 
   .bo-cuc {
