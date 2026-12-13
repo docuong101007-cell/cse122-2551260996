@@ -23,10 +23,10 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex08` | Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Bài mới nhất là `ex08`: cổng thông tin gồm thanh chuyên mục bên trái và 5 chuyên mục
-nội dung (Tình yêu và gia đình, Sức khỏe, Du lịch, Ẩm thực, Âm nhạc). Các liên kết
-neo cuộn mượt tới đúng chuyên mục, mỗi bài viết xếp chữ bên trái – ảnh bên phải,
-có liên kết "Về đầu trang" và responsive cho màn hình nhỏ (≤ 600px).
+Bài mới nhất là `ex08`: cổng thông tin gồm menu dọc 5 chuyên mục bên trái
+(Tình yêu và gia đình, Sức khỏe, Du lịch, Ẩm thực, Âm nhạc) và 4 nhóm nội dung với
+7 bài viết tóm tắt (tiêu đề xanh, ảnh minh họa 140px bên phải), có liên kết
+"Về đầu trang" ở cuối mỗi chuyên mục và responsive cho màn hình nhỏ (≤ 600px).
 
 ## Cấu trúc thư mục
 
@@ -43,12 +43,11 @@ cse122-2551260996/
 │   ├── index.html         # Cổng thông tin "Ai? Cái gì? Ở đâu?"
 │   ├── css/
 │   │   └── style.css      # CSS Grid, Flexbox, media query
-│   └── images/            # 8 ảnh minh họa cho bài viết
+│   └── images/            # 7 ảnh minh họa cho bài viết
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
-│   ├── ex08-screenshot.png
-│   └── ex08-mobile.png
+│   └── ex08-screenshot.png
 └── README.md
 ```
 
@@ -70,9 +69,7 @@ nhảy nhanh tới từng chuyên mục, bấm **Về đầu trang** để quay 
 
 ## Ảnh chụp giao diện
 
-![Giao diện bài ex08 – desktop](docs/ex08-screenshot.png)
-
-![Giao diện bài ex08 – mobile](docs/ex08-mobile.png)
+![Giao diện bài ex08](docs/ex08-screenshot.png)
 
 Ảnh cũ của bài ex07: `docs/ex07-screenshot.png`.
 
