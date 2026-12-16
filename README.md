@@ -21,7 +21,8 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex06` | Các món ngon Hà Nội |
 | `ex07` | Trang khuyến mãi dầu gội Double Rich |
 | `ex08` | Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" |
-| ex09 | Trang Hồ sơ cá nhân trực tuyến (CV Online) |
+| `ex09` | Trang Hồ sơ cá nhân trực tuyến (CV Online) |
+| `ex10` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
 Bài mới nhất là `ex08`: cổng thông tin gồm menu dọc 5 chuyên mục bên trái
