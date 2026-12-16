@@ -1,0 +1,12 @@
+{
+  "name": "cse122-2551260996",
+  "version": "1.0.0",
+  "description": "Bài tập HTML5, CSS hiện đại & thiết kế giao diện responsive - môn CSE122 (MSSV 2551260996)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "check": "echo \"Static HTML/CSS exercises ex01-ex11, ex25 ready\""
+  },
+  "author": "docuong101007-cell (2551260996)",
+  "license": "MIT"
+}

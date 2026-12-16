@@ -23,12 +23,13 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex08` | Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" |
 | `ex09` | Trang Hồ sơ cá nhân trực tuyến (CV Online) |
 | `ex10` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) |
+| `ex11` | Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Bài mới nhất là `ex08`: cổng thông tin gồm menu dọc 5 chuyên mục bên trái
-(Tình yêu và gia đình, Sức khỏe, Du lịch, Ẩm thực, Âm nhạc) và 4 nhóm nội dung với
-7 bài viết tóm tắt (tiêu đề xanh, ảnh minh họa 140px bên phải), có liên kết
-"Về đầu trang" ở cuối mỗi chuyên mục và responsive cho màn hình nhỏ (≤ 600px).
+Bài mới nhất là `ex11`: thư viện ảnh 6 danh thắng Việt Nam trình bày bằng lưới
+3 cột × 2 hàng (`repeat(3, 1fr)`), mỗi thẻ dùng `<figure>` và `<figcaption>`
+trên nền tối `#0f172a`, đồng bộ chiều cao ảnh `170px` với `object-fit: cover`
+và responsive cho màn hình vừa/nhỏ.
 
 ## Cấu trúc thư mục
 
@@ -46,10 +47,19 @@ cse122-2551260996/
 │   ├── css/
 │   │   └── style.css      # CSS Grid, Flexbox, media query
 │   └── images/            # 7 ảnh minh họa cho bài viết
+├── ex09/                  # Trang Hồ sơ cá nhân trực tuyến (CV Online)
+├── ex10/                  # Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)
+├── ex11/
+│   ├── index.html         # Thư viện ảnh danh thắng Việt Nam
+│   ├── css/
+│   │   └── style.css      # CSS Grid 3 cột, figure/figcaption, responsive
+│   └── images/            # 6 ảnh danh thắng Việt Nam
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
 │   └── ex08-screenshot.png
+├── .gitignore
+├── package.json
 └── README.md
 ```
 
@@ -59,8 +69,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với bài mới nhất: mở `ex08/index.html`, dùng thanh **CHUYÊN MỤC** bên trái để
-nhảy nhanh tới từng chuyên mục, bấm **Về đầu trang** để quay lại đầu trang.
+Ví dụ với bài mới nhất: mở `ex11/index.html` để xem bộ sưu tập 6 danh thắng Việt Nam trình bày theo lưới 3 cột bằng thẻ `<figure>` và `<figcaption>`.
 
 ## Công nghệ sử dụng
 
