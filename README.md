@@ -25,12 +25,13 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex10` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) |
 | `ex11` | Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) |
 | `ex12` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm (HTML5, CSS3, JavaScript) |
+| `ex13` | Đồng hồ số điện tử thời gian thực LED 7 thanh (`setInterval`, GIF) |
+| `ex14` | Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam" (CSS Grid, JavaScript DOM) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Bài mới nhất là `ex12`: ứng dụng in lịch tờ bloc theo Ngày – Tháng – Năm,
-tự động tính thứ trong tuần bằng `new Date()` và `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`,
-hiển thị lời chào theo giờ hệ thống (`Chào buổi sáng!`, `Chào buổi chiều!`, `Chào buổi tối!`),
-cập nhật tờ lịch ngay khi gửi biểu mẫu với `event.preventDefault()`.
+Bài mới nhất là `ex14`: trang chuyên đề **6 kỳ quan thiên nhiên Việt Nam**,
+kết xuất tự động 6 thẻ kỳ quan từ mảng đối tượng JavaScript vào lưới CSS Grid 3 cột × 2 hàng,
+với dải tiêu đề xanh lá – chữ vàng (`#2E7D32` / `#FFEB3B`), viền nhấn dưới chân ảnh và hỗ trợ responsive, dark mode.
 
 ## Cấu trúc thư mục
 
@@ -63,6 +64,20 @@ cse122-2551260996/
 │   │   └── script.js      # Xử lý Date, Intl.DateTimeFormat, lời chào theo giờ
 │   └── images/
 │       └── Nen.gif        # Ảnh nền lặp
+├── ex13/
+│   ├── index.html         # Đồng hồ số điện tử thời gian thực
+│   ├── css/
+│   │   └── style.css      # Khung đồng hồ nền đen, hộp lời chào, responsive, dark mode
+│   ├── js/
+│   │   └── script.js      # setInterval cập nhật giờ/phút/giây và lời chào theo giờ
+│   └── images/            # 10 ảnh số LED (00.gif–09.gif) và haicham.gif
+├── ex14/
+│   ├── index.html         # Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam"
+│   ├── css/
+│   │   └── style.css      # Dải tiêu đề xanh lá - chữ vàng, CSS Grid 3 cột, responsive
+│   ├── js/
+│   │   └── script.js      # Kết xuất 6 thẻ kỳ quan từ mảng dữ liệu đối tượng
+│   └── images/            # 6 ảnh kỳ quan thiên nhiên Việt Nam
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
@@ -78,7 +93,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với bài mới nhất: mở `ex12/index.html`, nhập Ngày, Tháng, Năm bất kỳ rồi bấm **In lịch** để xem tờ lịch cập nhật thứ trong tuần và lời chào theo giờ thực tế.
+Ví dụ với bài mới nhất: mở `ex14/index.html` để xem trang chuyên đề 6 kỳ quan thiên nhiên Việt Nam được kết xuất động bằng JavaScript và CSS Grid.
 
 ## Công nghệ sử dụng
 
