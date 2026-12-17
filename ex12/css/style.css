@@ -1,0 +1,208 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+  background-color: #f1f5f9;
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+}
+
+.khung-bai {
+  width: 100%;
+  max-width: 420px;
+  background-color: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+/* Tờ lịch bloc */
+.to-lich {
+  border: 1px solid #ccc;
+  background-color: #FFFFFF;
+  border-radius: 6px;
+  padding: 20px 16px 22px;
+  text-align: center;
+  font-family: "Times New Roman", Georgia, serif;
+}
+
+.to-lich .nam {
+  color: #C62828;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.to-lich .thang {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.to-lich .ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.05;
+  margin: 4px 0 8px;
+}
+
+.to-lich .thu {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Dòng lời chào */
+.chao {
+  color: #C62828;
+  font-size: 17px;
+  font-style: italic;
+  text-align: center;
+  margin: 16px 0;
+  font-family: "Times New Roman", Georgia, serif;
+}
+
+/* Biểu mẫu tra cứu */
+#form-lich {
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  justify-content: center;
+  background-color: #FFFFFF;
+}
+
+.o-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.o-nhap label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.o-nhap input {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 14px;
+  color: #0f172a;
+  background-color: #FFFFFF;
+}
+
+.o-nhap input:focus {
+  outline: none;
+  border-color: #1565C0;
+  box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.18);
+}
+
+.btn-in {
+  background-color: #546e7a;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.btn-in:hover {
+  background-color: #455a64;
+}
+
+.thong-bao-loi {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: #C62828;
+  text-align: center;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 480px) {
+  .khung-bai {
+    padding: 18px 14px;
+  }
+
+  #form-lich {
+    flex-wrap: wrap;
+  }
+
+  .o-nhap {
+    flex: 1 1 70px;
+  }
+
+  .btn-in {
+    width: 100%;
+    padding: 10px 14px;
+  }
+}
+
+/* Hỗ trợ Dark Mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #0f172a;
+    background-image: none;
+    color: #e2e8f0;
+  }
+
+  .khung-bai {
+    background-color: rgba(30, 41, 59, 0.96);
+    box-shadow: 0 12px 30px rgba(2, 6, 23, 0.55);
+  }
+
+  .to-lich {
+    background-color: #0f172a;
+    border-color: #334155;
+  }
+
+  .to-lich .nam,
+  .to-lich .ngay,
+  .chao,
+  .thong-bao-loi {
+    color: #f87171;
+  }
+
+  .to-lich .thang,
+  .to-lich .thu {
+    color: #60a5fa;
+  }
+
+  #form-lich {
+    background-color: #0f172a;
+    border-color: #3b82f6;
+  }
+
+  .o-nhap label {
+    color: #cbd5e1;
+  }
+
+  .o-nhap input {
+    background-color: #1e293b;
+    border-color: #475569;
+    color: #f8fafc;
+  }
+}
