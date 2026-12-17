@@ -1,110 +1,115 @@
-/* Thiết lập chung cho toàn trang */
-body {
-    font-family: "Times New Roman", Times, serif;
-    margin: 0;
-    padding: 20px;
-    color: #000000;
+:root {
+  --mau-nen: #ffffff;
+  --mau-chu: #000000;
+  --mau-tieu-de: #C2185B;
+  --mau-nen-nhan: #FFC0CB;
+  --mau-chu-nhan: #000000;
+  --mau-ban-quyen: #0000EE;
 }
 
-/* Khung bao ngoài giúp căn giữa nội dung trang */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+  padding: 20px;
+  background-color: var(--mau-nen);
+  color: var(--mau-chu);
+}
+
 .container {
-    max-width: 750px;
-    margin: 0 auto;
+  max-width: 750px;
+  margin: 0 auto;
 }
 
 /* Tiêu đề chính của công ty */
 h1 {
-    color: #C2185B;
-    font-size: 26px;
-    text-align: center;
-    margin: 0 0 22px 0;
+  color: var(--mau-tieu-de);
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px 0;
 }
 
-/* Bố cục lưới 2 cột (Cột trái 220px, cột phải chiếm phần còn lại) */
+/* Bố cục lưới 2 cột: Cột trái 220px, cột phải 1fr */
 .bo-cuc-2-cot {
-    display: grid;
-    grid-template-columns: 220px 1fr;
-    gap: 24px;
-    align-items: start;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: start;
 }
 
-/* Căn chỉnh hình ảnh trong cột trái */
 .cot-trai img {
-    width: 100%;
-    height: auto;
-    display: block;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
-/* Nhãn tiêu đề cho từng mục (1. Giới thiệu, 2. Liên hệ) */
+/* Nhãn tiêu đề từng mục */
 .nhan-muc {
-    background-color: #FFC0CB;
-    color: #000000;
-    font-weight: bold;
-    font-size: 16px;
-    display: inline-block;
-    padding: 4px 10px;
-    margin: 0 0 10px 0;
+  background-color: var(--mau-nen-nhan);
+  color: var(--mau-chu-nhan);
+  font-weight: bold;
+  font-size: 16px;
+  display: inline-block;
+  padding: 4px 10px;
+  margin: 0 0 10px 0;
 }
 
-/* Định dạng chung cho danh sách */
 ul {
-    margin-top: 0;
-    margin-bottom: 18px;
-    padding-left: 25px;
-    line-height: 1.9;
+  margin-top: 0;
+  margin-bottom: 18px;
+  padding-left: 25px;
+  line-height: 1.9;
 }
 
-/* Danh sách mục 1: Ký hiệu đầu dòng hình vuông đặc */
+/* Danh sách mục 1: ký hiệu vuông */
 .ds-vuong {
-    list-style-type: square;
+  list-style-type: square;
 }
 
-/* Danh sách mục 2: Ký hiệu đầu dòng hình tròn rỗng */
+/* Danh sách mục 2: ký hiệu tròn rỗng */
 .ds-tron {
-    list-style-type: circle;
+  list-style-type: circle;
 }
 
-/* Dòng bản quyền ở cuối cột phải */
+/* Dòng bản quyền cuối cột phải */
 .ban-quyen {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 14px;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
 }
 
 .ban-quyen a {
-    color: #0000EE;
-    text-decoration: underline;
+  color: var(--mau-ban-quyen);
+  text-decoration: underline;
 }
 
 /* Responsive cho màn hình nhỏ */
 @media (max-width: 600px) {
-    .bo-cuc-2-cot {
-        grid-template-columns: 1fr;
-    }
+  .bo-cuc-2-cot {
+    grid-template-columns: 1fr;
+  }
 
-    .cot-trai img {
-        max-width: 220px;
-        margin: 0 auto;
-    }
+  .cot-trai img {
+    max-width: 220px;
+    margin: 0 auto;
+  }
 }
 
 /* Hỗ trợ Dark Mode */
 @media (prefers-color-scheme: dark) {
-    body {
-        background-color: #0f172a;
-        color: #e2e8f0;
-    }
+  :root {
+    --mau-nen: #0f172a;
+    --mau-chu: #e2e8f0;
+    --mau-tieu-de: #f472b6;
+    --mau-chu-nhan: #0f172a;
+    --mau-ban-quyen: #93c5fd;
+  }
 
-    h1 {
-        color: #f472b6;
-    }
-
-    .nhan-muc {
-        background-color: #FFC0CB;
-        color: #0f172a;
-    }
-
-    .ban-quyen a {
-        color: #93c5fd;
-    }
+  .cot-trai img {
+    border-radius: 8px;
+  }
 }
