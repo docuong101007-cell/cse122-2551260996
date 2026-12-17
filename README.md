@@ -27,11 +27,12 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex12` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm (HTML5, CSS3, JavaScript) |
 | `ex13` | Đồng hồ số điện tử thời gian thực LED 7 thanh (`setInterval`, GIF) |
 | `ex14` | Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam" (CSS Grid, JavaScript DOM) |
+| `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator — CSS Grid 4×5, Parser an toàn) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Bài mới nhất là `ex14`: trang chuyên đề **6 kỳ quan thiên nhiên Việt Nam**,
-kết xuất tự động 6 thẻ kỳ quan từ mảng đối tượng JavaScript vào lưới CSS Grid 3 cột × 2 hàng,
-với dải tiêu đề xanh lá – chữ vàng (`#2E7D32` / `#FFEB3B`), viền nhấn dưới chân ảnh và hỗ trợ responsive, dark mode.
+Bài mới nhất là `ex15`: ứng dụng **Máy tính bỏ túi đơn giản (Calculator)** với màn hình 2 dòng (`.phep-tinh`, `.ket-qua`) nền `#022c22` chữ `#4ade80`,
+bàn phím lưới CSS Grid 4 cột × 5 hàng (nút `0` chiếm 2 cột), hỗ trợ cả chuột và bàn phím vật lý,
+tính toán biểu thức an toàn bằng bộ phân tích cú pháp đệ quy (không dùng `eval`).
 
 ## Cấu trúc thư mục
 
@@ -78,6 +79,12 @@ cse122-2551260996/
 │   ├── js/
 │   │   └── script.js      # Kết xuất 6 thẻ kỳ quan từ mảng dữ liệu đối tượng
 │   └── images/            # 6 ảnh kỳ quan thiên nhiên Việt Nam
+├── ex15/
+│   ├── index.html         # Ứng dụng Máy tính bỏ túi đơn giản (Calculator)
+│   ├── css/
+│   │   └── style.css      # Vỏ máy 320px, màn hình 2 dòng, bàn phím lưới 4 cột × 5 hàng
+│   └── js/
+│       └── script.js      # Lắng nghe bấm phím, parser tính biểu thức toán học an toàn
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
@@ -93,7 +100,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với bài mới nhất: mở `ex14/index.html` để xem trang chuyên đề 6 kỳ quan thiên nhiên Việt Nam được kết xuất động bằng JavaScript và CSS Grid.
+Ví dụ với bài mới nhất: mở `ex15/index.html` để sử dụng máy tính bỏ túi (nhập biểu thức bằng chuột hoặc bàn phím, ví dụ `12 + 8 × 3` rồi nhấn `=`).
 
 ## Công nghệ sử dụng
 
