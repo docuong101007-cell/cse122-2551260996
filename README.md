@@ -29,11 +29,12 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex14` | Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam" (CSS Grid, JavaScript DOM) |
 | `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator — CSS Grid 4×5, Parser an toàn) |
 | `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List — DOM & bộ đếm tự động) |
+| `ex17` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation — Regex & phản hồi trực quan) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Bài mới nhất là `ex16`: ứng dụng **Danh sách việc cần làm (To-do List)** trong khung `<article class="ung-dung">` rộng `600px`,
-hỗ trợ thêm việc mới qua `<form class="thanh-nhap">` (bấm **Thêm** hoặc nhấn `Enter`), bật/tắt trạng thái hoàn thành (`.done`),
-xoá công việc (`.nut-xoa`) và tự động cập nhật bộ đếm `"Còn X việc chưa hoàn thành"`.
+Bài mới nhất là `ex17`: biểu mẫu **Đăng ký tài khoản** (`<form class="the-dk">`) rộng `560px` trên nền `#fff7ed`,
+kiểm tra dữ liệu 4 trường (**Họ và tên**, **Email**, **Mật khẩu**, **Xác nhận mật khẩu**) theo sự kiện `input` và `submit`,
+phản hồi trực quan qua viền xanh `#16a34a` (`input.ok` / `.tb.ok`) và viền đỏ `#dc2626` (`input.loi` / `.tb.loi`).
 
 ## Cấu trúc thư mục
 
@@ -92,6 +93,12 @@ cse122-2551260996/
 │   │   └── style.css      # Khung ứng dụng 600px, header tím #6d28d9, trạng thái .done
 │   └── js/
 │       └── script.js      # Quản lý mảng trạng thái công việc, DOM thêm/xoá/đánh dấu & đếm
+├── ex17/
+│   ├── index.html         # Biểu mẫu Đăng ký tài khoản (Form Validation)
+│   ├── css/
+│   │   └── style.css      # Khung 560px nền kem #fff7ed, trạng thái input.loi / input.ok
+│   └── js/
+│       └── script.js      # Kiểm tra Họ tên, Regex Email, Mật khẩu & Xác nhận mật khẩu
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
@@ -107,7 +114,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với bài mới nhất: mở `ex16/index.html`, nhập tên công việc rồi bấm **Thêm** (hoặc nhấn `Enter`), bấm vào từng dòng để đánh dấu hoàn thành hoặc bấm **Xoá**.
+Ví dụ với bài mới nhất: mở `ex17/index.html`, nhập thông tin đăng ký và quan sát thông báo hợp lệ/báo lỗi trực tiếp dưới từng ô.
 
 ## Công nghệ sử dụng
 
