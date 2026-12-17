@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #f3f4f6;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Khung đồng hồ nền đen */
+.dong-ho {
+  background-color: #000000;
+  border-radius: 16px;
+  padding: 36px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.dong-ho img {
+  height: 72px;
+  width: auto;
+  display: block;
+}
+
+.hai-cham {
+  transition: opacity 0.2s ease;
+}
+
+/* Khung lời chào */
+.loi-chao-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+#loi-chao {
+  color: #b91c1c;
+  font-size: 44px;
+  font-weight: normal;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 560px) {
+  .dong-ho {
+    padding: 24px 12px;
+    gap: 6px;
+  }
+
+  .dong-ho img {
+    height: 48px;
+  }
+
+  #loi-chao {
+    font-size: 32px;
+  }
+}
+
+/* Hỗ trợ Dark Mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #111827;
+  }
+
+  .loi-chao-box {
+    background-color: #1f2937;
+  }
+
+  #loi-chao {
+    color: #f87171;
+  }
+}
