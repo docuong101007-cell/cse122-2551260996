@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "start": "npx serve .",
-    "check": "echo \"Static HTML/CSS/JS exercises ex01-ex15, ex25 ready\""
+    "check": "echo \"Static HTML/CSS/JS exercises ex01-ex16, ex25 ready\""
   },
   "author": "docuong101007-cell (2551260996)",
   "license": "MIT"

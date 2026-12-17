@@ -28,11 +28,12 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex13` | Đồng hồ số điện tử thời gian thực LED 7 thanh (`setInterval`, GIF) |
 | `ex14` | Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam" (CSS Grid, JavaScript DOM) |
 | `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator — CSS Grid 4×5, Parser an toàn) |
+| `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List — DOM & bộ đếm tự động) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Bài mới nhất là `ex15`: ứng dụng **Máy tính bỏ túi đơn giản (Calculator)** với màn hình 2 dòng (`.phep-tinh`, `.ket-qua`) nền `#022c22` chữ `#4ade80`,
-bàn phím lưới CSS Grid 4 cột × 5 hàng (nút `0` chiếm 2 cột), hỗ trợ cả chuột và bàn phím vật lý,
-tính toán biểu thức an toàn bằng bộ phân tích cú pháp đệ quy (không dùng `eval`).
+Bài mới nhất là `ex16`: ứng dụng **Danh sách việc cần làm (To-do List)** trong khung `<article class="ung-dung">` rộng `600px`,
+hỗ trợ thêm việc mới qua `<form class="thanh-nhap">` (bấm **Thêm** hoặc nhấn `Enter`), bật/tắt trạng thái hoàn thành (`.done`),
+xoá công việc (`.nut-xoa`) và tự động cập nhật bộ đếm `"Còn X việc chưa hoàn thành"`.
 
 ## Cấu trúc thư mục
 
@@ -85,6 +86,12 @@ cse122-2551260996/
 │   │   └── style.css      # Vỏ máy 320px, màn hình 2 dòng, bàn phím lưới 4 cột × 5 hàng
 │   └── js/
 │       └── script.js      # Lắng nghe bấm phím, parser tính biểu thức toán học an toàn
+├── ex16/
+│   ├── index.html         # Ứng dụng Quản lý danh sách việc cần làm (To-do List)
+│   ├── css/
+│   │   └── style.css      # Khung ứng dụng 600px, header tím #6d28d9, trạng thái .done
+│   └── js/
+│       └── script.js      # Quản lý mảng trạng thái công việc, DOM thêm/xoá/đánh dấu & đếm
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
@@ -100,7 +107,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với bài mới nhất: mở `ex15/index.html` để sử dụng máy tính bỏ túi (nhập biểu thức bằng chuột hoặc bàn phím, ví dụ `12 + 8 × 3` rồi nhấn `=`).
+Ví dụ với bài mới nhất: mở `ex16/index.html`, nhập tên công việc rồi bấm **Thêm** (hoặc nhấn `Enter`), bấm vào từng dòng để đánh dấu hoàn thành hoặc bấm **Xoá**.
 
 ## Công nghệ sử dụng
 
