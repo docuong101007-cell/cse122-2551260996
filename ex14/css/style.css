@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f4;
+  color: #333333;
+  line-height: 1.5;
+  padding: 24px 16px 40px;
+}
+
+.trang-chuyen-de {
+  max-width: 980px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Dải tiêu đề xanh lá - chữ vàng */
+header {
+  background-color: #2E7D32;
+  color: #FFEB3B;
+  text-align: center;
+  padding: 18px;
+}
+
+header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Đoạn dẫn nhập */
+.dan-nhap {
+  color: #1b5e20;
+  font-style: italic;
+  font-size: 14px;
+  text-align: center;
+  padding: 14px 24px;
+  border-bottom: 1px solid #e0e6df;
+}
+
+/* Lưới 3 cột × 2 hàng */
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+/* Mỗi thẻ kỳ quan */
+.the {
+  background-color: #ffffff;
+  border: 1px solid #e0e6df;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.the:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(46, 125, 50, 0.14);
+}
+
+.the img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 3px solid #2E7D32;
+}
+
+.noi-dung-the {
+  padding: 12px 14px 16px;
+}
+
+.the h2 {
+  color: #1b5e20;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.the p {
+  color: #4b5563;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Responsive cho màn hình vừa và nhỏ */
+@media (max-width: 820px) {
+  .luoi-ky-quan {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 12px 10px 24px;
+  }
+
+  header h1 {
+    font-size: 19px;
+  }
+
+  .dan-nhap {
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 16px;
+  }
+}
+
+/* Hỗ trợ Dark Mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #111827;
+    color: #e5e7eb;
+  }
+
+  .trang-chuyen-de {
+    background-color: #1f2937;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+
+  .dan-nhap {
+    color: #86efac;
+    border-bottom-color: #374151;
+  }
+
+  .the {
+    background-color: #111827;
+    border-color: #374151;
+  }
+
+  .the h2 {
+    color: #86efac;
+  }
+
+  .the p {
+    color: #d1d5db;
+  }
+}
