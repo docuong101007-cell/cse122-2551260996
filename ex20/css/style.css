@@ -187,3 +187,34 @@ body {
 .effect-alpha {
   opacity: 0.4;
 }
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 600px) {
+  .lab-header h1 {
+    font-size: 20px;
+  }
+
+  .khung-anh {
+    padding: 24px 16px 20px;
+  }
+
+  .gold-title {
+    font-size: 28px;
+  }
+
+  .effect-btn {
+    padding: 8px 11px;
+    font-size: 12.5px;
+  }
+}
+
+/* Hỗ trợ Dark Mode qua biến :root */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --text-page: #f1f5f9;
+    --text-muted: #94a3b8;
+    --btn-bg: #1e293b;
+    --btn-hover: #334155;
+  }
+}
