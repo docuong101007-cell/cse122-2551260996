@@ -31,11 +31,12 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List — DOM & bộ đếm tự động) |
 | `ex17` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation — Regex & phản hồi trực quan) |
 | `ex18` | Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột (CSS Grid, Drop Cap, `columns: 2`) |
+| `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" (CSS Grid `300px 1fr`, `text-shadow`, viền nét đứt) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Bài mới nhất là `ex18`: trang bài viết ẩm thực **Bông điên điển – Món ngon mùa nước nổi** dùng bố cục CSS Grid 2 cột (`2fr 1fr`),
-chữ cái đầu rơi (`.cot-bai p:first-of-type::first-letter`) màu cam `#E65100`, ảnh `images/Diendien.jpg` bo góc `8px`,
-và hộp `<aside>` **Hương vị miền Nam** chia danh sách 7 đặc sản thành 2 cột (`columns: 2`).
+Bài mới nhất là `ex19`: trang giới thiệu địa danh **Mũi Né – Huyền bí và quyến rũ** với bố cục CSS Grid 2 cột (`300px 1fr`),
+ảnh `images/muine.jpg` bo góc `8px` có `box-shadow`, tiêu đề vàng đồng `#C9A227` có bóng đổ kép (`text-shadow`),
+khung nội dung viền nét đứt `2px dashed #E07B00` và tô nổi bật từ khóa địa danh (**Phan Thiết**, **Hòn Rơm**).
 
 ## Cấu trúc thư mục
 
@@ -106,11 +107,18 @@ cse122-2551260996/
 │   │   └── style.css      # Biến :root, CSS Grid 2fr 1fr, Drop Cap, aside columns: 2
 │   └── images/
 │       └── Diendien.jpg   # Ảnh minh họa bông điên điển mùa nước nổi
+├── ex19/
+│   ├── index.html         # Trang địa danh "Mũi Né – Huyền bí và quyến rũ"
+│   ├── css/
+│   │   └── style.css      # Biến :root, Grid 300px 1fr, text-shadow kép, viền nét đứt #E07B00
+│   └── images/
+│       └── muine.jpg      # Ảnh minh họa đồi cát Mũi Né
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
 │   ├── ex08-screenshot.png
-│   └── ex18-screenshot.png
+│   ├── ex18-screenshot.png
+│   └── ex19-screenshot.png
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -122,7 +130,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với bài mới nhất: mở `ex18/index.html` để xem trang bài viết "Bông điên điển" kèm hộp "Hương vị miền Nam" chia 2 cột.
+Ví dụ với bài mới nhất: mở `ex19/index.html` để xem trang địa danh "Mũi Né – Huyền bí và quyến rũ" với tiêu đề đổ bóng và khung viền nét đứt.
 
 ## Công nghệ sử dụng
 
@@ -134,9 +142,9 @@ Ví dụ với bài mới nhất: mở `ex18/index.html` để xem trang bài vi
 
 ## Ảnh chụp giao diện
 
-![Giao diện bài ex18](docs/ex18-screenshot.png)
+![Giao diện bài ex19](docs/ex19-screenshot.png)
 
-Các ảnh chụp trước đó: `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
+Các ảnh chụp trước đó: `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
 
 ## Ghi chú
 
