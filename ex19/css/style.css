@@ -89,3 +89,42 @@ body {
   color: var(--highlight-color);
   font-weight: 700;
 }
+
+/* Responsive cho màn hình vừa và nhỏ */
+@media (max-width: 720px) {
+  .page-wrapper {
+    padding: 20px 16px;
+  }
+
+  .destination-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .destination-media img {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  .destination-content h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+}
+
+/* Hỗ trợ Dark Mode qua biến :root */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --bg-card: #1e293b;
+    --bg-box: #162032;
+    --text-main: #e2e8f0;
+    --title-gold: #facc15;
+    --border-orange: #fb923c;
+    --highlight-color: #f87171;
+    --title-shadow-light: rgba(255, 255, 255, 0.12);
+    --title-shadow-dark: rgba(0, 0, 0, 0.65);
+    --image-shadow: rgba(0, 0, 0, 0.55);
+    --card-border: #334155;
+  }
+}
