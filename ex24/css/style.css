@@ -1,0 +1,213 @@
+:root {
+  --bg-page: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border-card: #e2e8f0;
+  --indigo: #4f46e5;
+  --indigo-shadow: rgba(79, 70, 229, 0.22);
+  --badge-bg: #f1f5f9;
+  --badge-text: #475569;
+  --badge-hot-bg: #eef2ff;
+  --btn-bg: #f1f5f9;
+  --btn-text: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  min-height: 100vh;
+  padding: 44px 20px 56px;
+  line-height: 1.5;
+}
+
+.pricing-container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.pricing-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.pricing-header p {
+  font-size: 14.5px;
+  color: var(--text-muted);
+}
+
+/* Lưới 3 cột bằng nhau */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* Thẻ gói dịch vụ dùng Flexbox dọc */
+.plan {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 14px;
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan:hover {
+  transform: translateY(-4px);
+}
+
+/* Gói nổi bật ở giữa */
+.plan.hot {
+  border: 2px solid var(--indigo);
+  transform: translateY(-10px);
+  box-shadow: 0 18px 36px var(--indigo-shadow);
+}
+
+.plan.hot:hover {
+  transform: translateY(-14px);
+}
+
+.badge {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.badge-hot {
+  background-color: var(--badge-hot-bg);
+  color: var(--indigo);
+}
+
+.plan h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 18px;
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.plan.hot .price {
+  color: var(--indigo);
+}
+
+/* Danh sách quyền lợi chiếm phần còn lại để nút căn đều đáy */
+.features {
+  list-style: none;
+  flex: 1;
+  margin-bottom: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-card);
+}
+
+.features li {
+  font-size: 14px;
+  padding: 6px 0;
+  color: var(--text-main);
+}
+
+.features li::before {
+  content: "✓ ";
+  color: var(--indigo);
+  font-weight: 700;
+}
+
+/* Nút CTA dưới cùng */
+.cta-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  font-size: 14.5px;
+  font-weight: 700;
+  padding: 11px 16px;
+  border-radius: 10px;
+  transition: filter 0.2s ease, transform 0.1s ease;
+}
+
+.cta-btn:hover {
+  filter: brightness(0.95);
+}
+
+.cta-btn.cta-hot {
+  background-color: var(--indigo);
+  color: #ffffff;
+}
+
+.cta-btn.cta-hot:hover {
+  filter: brightness(1.08);
+}
+
+/* Responsive: thu gọn 1 cột và bỏ nâng thẻ Pro trên màn hình <= 768px */
+@media (max-width: 768px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .plan.hot,
+  .plan.hot:hover {
+    transform: none;
+  }
+
+  .pricing-header h1 {
+    font-size: 24px;
+  }
+}
+
+/* Hỗ trợ Dark Mode qua biến :root */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --bg-card: #1e293b;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border-card: #334155;
+    --indigo: #818cf8;
+    --indigo-shadow: rgba(129, 140, 248, 0.25);
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-hot-bg: #312e81;
+    --btn-bg: #334155;
+    --btn-text: #f8fafc;
+  }
+
+  .cta-btn.cta-hot {
+    background-color: #4f46e5;
+  }
+}
