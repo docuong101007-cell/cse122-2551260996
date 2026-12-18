@@ -38,11 +38,11 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom (`scale(1.12)`, lớp phủ chú thích) |
 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table — Pure CSS, `.plan.hot`) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
+| `ex26` | Form đăng ký CLB Lập trình Web với Bootstrap 6 (`6.0.0-alpha.2`, `data-bs-validate`) |
 
-Các bài mới nhất là `ex22`, `ex23` và `ex24`:
-- `ex22`: Chuyển đổi Sáng / Tối bằng CSS Variables (`:root` / `body.toi`) và JavaScript (`classList.toggle('toi')`), chuyển màu mượt bằng `transition`.
-- `ex23`: Thư viện 6 danh thắng Việt Nam 3 cột × 2 hàng với hiệu ứng phóng to `.o-anh:hover img { transform: scale(1.12); }` và lớp phủ `.lop-phu`.
-- `ex24`: Bảng giá 3 gói (`Starter`, `Pro`, `Team`) viết bằng CSS thuần (`repeat(3, 1fr)`, Flexbox căn đáy CTA, làm nổi bật `.plan.hot`).
+Bài mới nhất là `ex26`: biểu mẫu **Đăng ký Câu lạc bộ Lập trình Web** xây dựng bằng **Bootstrap 6 (`6.0.0-alpha.2`)**
+với hệ thống lưới `row g-5` + `md:col-6`, các lớp mới `.form-field`, `.radio`, `.check`, `.btn-solid`, `.alert.theme-success`,
+xác thực trực tiếp bằng `data-bs-validate` và JavaScript hiển thị kết quả đăng ký ngay trong trang.
 
 ## Cấu trúc thư mục
 
@@ -146,6 +146,12 @@ cse122-2551260996/
 │   └── css/
 │       └── style.css      # Grid 3 cột, Flexbox căn đáy CTA, .plan.hot nổi bật
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
+├── ex26/
+│   ├── index.html         # Form đăng ký CLB Lập trình Web (Bootstrap 6.0.0-alpha.2)
+│   ├── css/
+│   │   └── style.css      # .club-card max-width 720px, biến :root và Dark Mode
+│   └── js/
+│       └── script.js      # Xử lý submit/reset và hiển thị thông báo #ketQua
 ├── docs/
 │   ├── ex07-screenshot.png
 │   ├── ex08-screenshot.png
@@ -155,7 +161,8 @@ cse122-2551260996/
 │   ├── ex21-screenshot.png
 │   ├── ex22-screenshot.png
 │   ├── ex23-screenshot.png
-│   └── ex24-screenshot.png
+│   ├── ex24-screenshot.png
+│   └── ex26-screenshot.png
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -167,7 +174,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với các bài mới nhất: mở `ex22/index.html` để gạt nút Sáng/Tối, `ex23/index.html` để rê chuột xem hiệu ứng Hover Zoom, hoặc `ex24/index.html` để xem bảng giá 3 gói.
+Ví dụ với bài mới nhất: mở `ex26/index.html`, điền thông tin đăng ký CLB Lập trình Web rồi bấm **Đăng ký ngay** để xem thông báo `#ketQua`, hoặc bấm **Nhập lại** để reset.
 
 ## Công nghệ sử dụng
 
@@ -179,13 +186,9 @@ Ví dụ với các bài mới nhất: mở `ex22/index.html` để gạt nút S
 
 ## Ảnh chụp giao diện
 
-![Giao diện bài ex22](docs/ex22-screenshot.png)
+![Giao diện bài ex26](docs/ex26-screenshot.png)
 
-![Giao diện bài ex23](docs/ex23-screenshot.png)
-
-![Giao diện bài ex24](docs/ex24-screenshot.png)
-
-Các ảnh chụp trước đó: `docs/ex21-screenshot.png`, `docs/ex20-screenshot.png`, `docs/ex19-screenshot.png`, `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
+Các ảnh chụp trước đó: `docs/ex24-screenshot.png`, `docs/ex23-screenshot.png`, `docs/ex22-screenshot.png`, `docs/ex21-screenshot.png`, `docs/ex20-screenshot.png`, `docs/ex19-screenshot.png`, `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
 
 ## Ghi chú
 
