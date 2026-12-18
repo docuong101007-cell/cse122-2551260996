@@ -117,3 +117,36 @@ aside.southern-flavors ul {
 aside.southern-flavors li {
   break-inside: avoid;
 }
+
+/* Responsive cho màn hình vừa và nhỏ */
+@media (max-width: 720px) {
+  .article-container {
+    padding: 20px 18px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .cot-bai {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  aside.southern-flavors ul {
+    columns: 1;
+  }
+}
+
+/* Hỗ trợ Dark Mode qua biến :root */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --bg-card: #1e293b;
+    --text-main: #e2e8f0;
+    --accent-orange: #fb923c;
+    --accent-green: #4ade80;
+    --aside-bg: #0f291e;
+    --border-subtle: #334155;
+  }
+}
