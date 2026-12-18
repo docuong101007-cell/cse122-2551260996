@@ -1,0 +1,114 @@
+:root {
+  --bg-page: #f8fafc;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --card-shadow: rgba(15, 23, 42, 0.14);
+  --overlay-start: rgba(0, 0, 0, 0);
+  --overlay-end: rgba(0, 0, 0, 0.78);
+  --overlay-text: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  min-height: 100vh;
+  padding: 36px 20px 48px;
+  line-height: 1.5;
+}
+
+.gallery-container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.gallery-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.gallery-header p {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* Lưới 3 cột */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* Khung từng ảnh */
+.o-anh {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px var(--card-shadow);
+  cursor: pointer;
+}
+
+.o-anh img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.o-anh:hover img {
+  transform: scale(1.12);
+}
+
+/* Lớp phủ chú thích dưới chân ảnh */
+.lop-phu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 14px 12px;
+  background: linear-gradient(to bottom, var(--overlay-start), var(--overlay-end));
+  color: var(--overlay-text);
+  font-size: 15px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+/* Responsive cho màn hình vừa và nhỏ */
+@media (max-width: 860px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .gallery-header h1 {
+    font-size: 22px;
+  }
+
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Hỗ trợ Dark Mode qua biến :root */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --card-shadow: rgba(0, 0, 0, 0.45);
+  }
+}
