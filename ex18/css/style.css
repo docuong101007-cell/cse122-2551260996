@@ -1,0 +1,119 @@
+:root {
+  --bg-page: #f8faf8;
+  --bg-card: #ffffff;
+  --text-main: #1f2937;
+  --accent-orange: #E65100;
+  --accent-green: #2E7D32;
+  --aside-bg: #f4fbf4;
+  --border-subtle: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.7;
+  padding: 28px 16px;
+}
+
+.article-container {
+  max-width: 920px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 30px 32px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+}
+
+/* Tiêu đề chính 2 dòng */
+.article-header {
+  margin-bottom: 18px;
+}
+
+h1 {
+  color: var(--accent-orange);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+/* Bố cục bài báo 2 cột (2fr : 1fr) */
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 24px;
+}
+
+.article-text p {
+  font-size: 16px;
+  margin-bottom: 14px;
+  text-align: justify;
+}
+
+.article-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Chữ cái đầu rơi chỉ áp dụng cho đoạn văn đầu tiên */
+.cot-bai p:first-of-type::first-letter {
+  color: var(--accent-orange);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.85;
+  float: left;
+  margin: 4px 10px 0 0;
+}
+
+/* Cột phải: ảnh bo góc 8px */
+.article-media img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Hộp phụ Hương vị miền Nam */
+aside.southern-flavors {
+  border: 2px solid var(--accent-green);
+  background-color: var(--aside-bg);
+  border-radius: 8px;
+  padding: 18px 22px;
+}
+
+aside.southern-flavors h2 {
+  color: var(--accent-green);
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+aside.southern-flavors ul {
+  columns: 2;
+  column-gap: 32px;
+  padding-left: 20px;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+aside.southern-flavors li {
+  break-inside: avoid;
+}
