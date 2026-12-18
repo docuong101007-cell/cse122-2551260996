@@ -1,0 +1,32 @@
+:root {
+  --card-max-width: 720px;
+  --page-dark-bg: #0f172a;
+  --card-dark-bg: #1e293b;
+  --card-dark-border: #334155;
+  --text-dark: #e2e8f0;
+  --input-dark-bg: #0f172a;
+  --input-dark-border: #475569;
+}
+
+.club-card {
+  max-width: var(--card-max-width);
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--page-dark-bg);
+    color: var(--text-dark);
+  }
+
+  .club-card {
+    background-color: var(--card-dark-bg);
+    border-color: var(--card-dark-border);
+    color: var(--text-dark);
+  }
+
+  .club-card .form-control {
+    background-color: var(--input-dark-bg);
+    border-color: var(--input-dark-border);
+    color: var(--text-dark);
+  }
+}
