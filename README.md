@@ -30,11 +30,12 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator — CSS Grid 4×5, Parser an toàn) |
 | `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List — DOM & bộ đếm tự động) |
 | `ex17` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation — Regex & phản hồi trực quan) |
+| `ex18` | Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột (CSS Grid, Drop Cap, `columns: 2`) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Bài mới nhất là `ex17`: biểu mẫu **Đăng ký tài khoản** (`<form class="the-dk">`) rộng `560px` trên nền `#fff7ed`,
-kiểm tra dữ liệu 4 trường (**Họ và tên**, **Email**, **Mật khẩu**, **Xác nhận mật khẩu**) theo sự kiện `input` và `submit`,
-phản hồi trực quan qua viền xanh `#16a34a` (`input.ok` / `.tb.ok`) và viền đỏ `#dc2626` (`input.loi` / `.tb.loi`).
+Bài mới nhất là `ex18`: trang bài viết ẩm thực **Bông điên điển – Món ngon mùa nước nổi** dùng bố cục CSS Grid 2 cột (`2fr 1fr`),
+chữ cái đầu rơi (`.cot-bai p:first-of-type::first-letter`) màu cam `#E65100`, ảnh `images/Diendien.jpg` bo góc `8px`,
+và hộp `<aside>` **Hương vị miền Nam** chia danh sách 7 đặc sản thành 2 cột (`columns: 2`).
 
 ## Cấu trúc thư mục
 
@@ -99,10 +100,17 @@ cse122-2551260996/
 │   │   └── style.css      # Khung 560px nền kem #fff7ed, trạng thái input.loi / input.ok
 │   └── js/
 │       └── script.js      # Kiểm tra Họ tên, Regex Email, Mật khẩu & Xác nhận mật khẩu
+├── ex18/
+│   ├── index.html         # Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột
+│   ├── css/
+│   │   └── style.css      # Biến :root, CSS Grid 2fr 1fr, Drop Cap, aside columns: 2
+│   └── images/
+│       └── Diendien.jpg   # Ảnh minh họa bông điên điển mùa nước nổi
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
-│   └── ex08-screenshot.png
+│   ├── ex08-screenshot.png
+│   └── ex18-screenshot.png
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -114,7 +122,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với bài mới nhất: mở `ex17/index.html`, nhập thông tin đăng ký và quan sát thông báo hợp lệ/báo lỗi trực tiếp dưới từng ô.
+Ví dụ với bài mới nhất: mở `ex18/index.html` để xem trang bài viết "Bông điên điển" kèm hộp "Hương vị miền Nam" chia 2 cột.
 
 ## Công nghệ sử dụng
 
@@ -126,9 +134,9 @@ Ví dụ với bài mới nhất: mở `ex17/index.html`, nhập thông tin đă
 
 ## Ảnh chụp giao diện
 
-![Giao diện bài ex08](docs/ex08-screenshot.png)
+![Giao diện bài ex18](docs/ex18-screenshot.png)
 
-Ảnh cũ của bài ex07: `docs/ex07-screenshot.png`.
+Các ảnh chụp trước đó: `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
 
 ## Ghi chú
 
