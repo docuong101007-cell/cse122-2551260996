@@ -34,11 +34,15 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" (CSS Grid `300px 1fr`, `text-shadow`, viền nét đứt) |
 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter (13 hiệu ứng + chữ vàng ánh kim) |
 | `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas (`banner`, `menu`, `main`, `qc`) |
+| `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS (`.toi`, nút gạt 64×32px) |
+| `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom (`scale(1.12)`, lớp phủ chú thích) |
+| `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table — Pure CSS, `.plan.hot`) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Các bài mới nhất là `ex20` và `ex21`:
-- `ex20`: Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter (`<filter id="song">`) với 13 nút điều khiển, mặc định bật `Gray`, chữ `"Special For You"` vàng ánh kim (`background-clip: text`).
-- `ex21`: Bố cục cổng thông tin 4 vùng bằng `grid-template-areas: "banner banner banner" "menu main qc"`, hỗ trợ responsive 1 cột trên thiết bị di động và dark mode.
+Các bài mới nhất là `ex22`, `ex23` và `ex24`:
+- `ex22`: Chuyển đổi Sáng / Tối bằng CSS Variables (`:root` / `body.toi`) và JavaScript (`classList.toggle('toi')`), chuyển màu mượt bằng `transition`.
+- `ex23`: Thư viện 6 danh thắng Việt Nam 3 cột × 2 hàng với hiệu ứng phóng to `.o-anh:hover img { transform: scale(1.12); }` và lớp phủ `.lop-phu`.
+- `ex24`: Bảng giá 3 gói (`Starter`, `Pro`, `Team`) viết bằng CSS thuần (`repeat(3, 1fr)`, Flexbox căn đáy CTA, làm nổi bật `.plan.hot`).
 
 ## Cấu trúc thư mục
 
@@ -126,6 +130,21 @@ cse122-2551260996/
 │   ├── css/
 │   │   └── style.css      # grid-template-areas, banner đỏ #C62828, responsive 1 cột
 │   └── images/            # LogoTT.gif, Nen_banner.jpg, Qcao01.gif, Qcao02.gif
+├── ex22/
+│   ├── index.html         # Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+│   ├── css/
+│   │   └── style.css      # Biến :root và body.toi, nút gạt 64×32px, transition mượt
+│   └── js/
+│       └── script.js      # Toggle class .toi trên <body> và cập nhật trạng thái
+├── ex23/
+│   ├── index.html         # Thư viện ảnh nghệ thuật hiệu ứng Hover Zoom (6 danh thắng)
+│   ├── css/
+│   │   └── style.css      # Lưới 3 cột, scale(1.12), lớp phủ .lop-phu, responsive
+│   └── images/            # 6 ảnh danh thắng Việt Nam
+├── ex24/
+│   ├── index.html         # Bảng giá dịch vụ 3 gói (Starter, Pro, Team — Pure CSS)
+│   └── css/
+│       └── style.css      # Grid 3 cột, Flexbox căn đáy CTA, .plan.hot nổi bật
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
@@ -133,7 +152,10 @@ cse122-2551260996/
 │   ├── ex18-screenshot.png
 │   ├── ex19-screenshot.png
 │   ├── ex20-screenshot.png
-│   └── ex21-screenshot.png
+│   ├── ex21-screenshot.png
+│   ├── ex22-screenshot.png
+│   ├── ex23-screenshot.png
+│   └── ex24-screenshot.png
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -145,7 +167,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với các bài mới nhất: mở `ex20/index.html` để thử 13 hiệu ứng ảnh CSS3/SVG, hoặc `ex21/index.html` để xem cổng thông tin 4 vùng CSS Grid Areas.
+Ví dụ với các bài mới nhất: mở `ex22/index.html` để gạt nút Sáng/Tối, `ex23/index.html` để rê chuột xem hiệu ứng Hover Zoom, hoặc `ex24/index.html` để xem bảng giá 3 gói.
 
 ## Công nghệ sử dụng
 
@@ -157,11 +179,13 @@ Ví dụ với các bài mới nhất: mở `ex20/index.html` để thử 13 hi�
 
 ## Ảnh chụp giao diện
 
-![Giao diện bài ex20](docs/ex20-screenshot.png)
+![Giao diện bài ex22](docs/ex22-screenshot.png)
 
-![Giao diện bài ex21](docs/ex21-screenshot.png)
+![Giao diện bài ex23](docs/ex23-screenshot.png)
 
-Các ảnh chụp trước đó: `docs/ex19-screenshot.png`, `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
+![Giao diện bài ex24](docs/ex24-screenshot.png)
+
+Các ảnh chụp trước đó: `docs/ex21-screenshot.png`, `docs/ex20-screenshot.png`, `docs/ex19-screenshot.png`, `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
 
 ## Ghi chú
 
