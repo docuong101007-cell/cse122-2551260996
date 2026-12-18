@@ -180,3 +180,50 @@ body {
   border-radius: 8px;
   border: 1px solid var(--border-color);
 }
+
+/* Responsive: thu gọn thành 1 cột trên thiết bị di động */
+@media (max-width: 768px) {
+  .portal-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .portal-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .banner-title h1 {
+    font-size: 22px;
+  }
+
+  .portal-menu ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .portal-ads {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* Hỗ trợ Dark Mode qua biến :root */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --bg-surface: #1e293b;
+    --text-main: #e2e8f0;
+    --text-muted: #94a3b8;
+    --topic-bg: #713f12;
+    --topic-text: #fef08a;
+    --border-color: #334155;
+    --sample-bg: #162032;
+  }
+}
