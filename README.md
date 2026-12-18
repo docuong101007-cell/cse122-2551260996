@@ -32,11 +32,13 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex17` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation — Regex & phản hồi trực quan) |
 | `ex18` | Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột (CSS Grid, Drop Cap, `columns: 2`) |
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" (CSS Grid `300px 1fr`, `text-shadow`, viền nét đứt) |
+| `ex20` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter (13 hiệu ứng + chữ vàng ánh kim) |
+| `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas (`banner`, `menu`, `main`, `qc`) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 
-Bài mới nhất là `ex19`: trang giới thiệu địa danh **Mũi Né – Huyền bí và quyến rũ** với bố cục CSS Grid 2 cột (`300px 1fr`),
-ảnh `images/muine.jpg` bo góc `8px` có `box-shadow`, tiêu đề vàng đồng `#C9A227` có bóng đổ kép (`text-shadow`),
-khung nội dung viền nét đứt `2px dashed #E07B00` và tô nổi bật từ khóa địa danh (**Phan Thiết**, **Hòn Rơm**).
+Các bài mới nhất là `ex20` và `ex21`:
+- `ex20`: Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter (`<filter id="song">`) với 13 nút điều khiển, mặc định bật `Gray`, chữ `"Special For You"` vàng ánh kim (`background-clip: text`).
+- `ex21`: Bố cục cổng thông tin 4 vùng bằng `grid-template-areas: "banner banner banner" "menu main qc"`, hỗ trợ responsive 1 cột trên thiết bị di động và dark mode.
 
 ## Cấu trúc thư mục
 
@@ -113,12 +115,25 @@ cse122-2551260996/
 │   │   └── style.css      # Biến :root, Grid 300px 1fr, text-shadow kép, viền nét đứt #E07B00
 │   └── images/
 │       └── muine.jpg      # Ảnh minh họa đồi cát Mũi Né
+├── ex20/
+│   ├── index.html         # Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter (13 nút)
+│   ├── css/
+│   │   └── style.css      # Biến :root, khung #1c2226, chữ vàng ánh kim, 13 hiệu ứng
+│   └── images/
+│       └── hoahong.gif    # Ảnh hoa hồng thử hiệu ứng
+├── ex21/
+│   ├── index.html         # Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+│   ├── css/
+│   │   └── style.css      # grid-template-areas, banner đỏ #C62828, responsive 1 cột
+│   └── images/            # LogoTT.gif, Nen_banner.jpg, Qcao01.gif, Qcao02.gif
 ├── ex25/                  # Trang du lịch dùng Bootstrap 5
 ├── docs/
 │   ├── ex07-screenshot.png
 │   ├── ex08-screenshot.png
 │   ├── ex18-screenshot.png
-│   └── ex19-screenshot.png
+│   ├── ex19-screenshot.png
+│   ├── ex20-screenshot.png
+│   └── ex21-screenshot.png
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -130,7 +145,7 @@ cse122-2551260996/
 2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
 3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
 
-Ví dụ với bài mới nhất: mở `ex19/index.html` để xem trang địa danh "Mũi Né – Huyền bí và quyến rũ" với tiêu đề đổ bóng và khung viền nét đứt.
+Ví dụ với các bài mới nhất: mở `ex20/index.html` để thử 13 hiệu ứng ảnh CSS3/SVG, hoặc `ex21/index.html` để xem cổng thông tin 4 vùng CSS Grid Areas.
 
 ## Công nghệ sử dụng
 
@@ -142,9 +157,11 @@ Ví dụ với bài mới nhất: mở `ex19/index.html` để xem trang địa 
 
 ## Ảnh chụp giao diện
 
-![Giao diện bài ex19](docs/ex19-screenshot.png)
+![Giao diện bài ex20](docs/ex20-screenshot.png)
 
-Các ảnh chụp trước đó: `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
+![Giao diện bài ex21](docs/ex21-screenshot.png)
+
+Các ảnh chụp trước đó: `docs/ex19-screenshot.png`, `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
 
 ## Ghi chú
 
