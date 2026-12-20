@@ -1,0 +1,37 @@
+:root {
+  --container-max-width: 900px;
+  --carousel-img-height: 360px;
+  --carousel-img-height-sm: 240px;
+  --dark-bg: #0f172a;
+  --dark-surface: #1e293b;
+  --dark-border: #334155;
+  --dark-text: #e2e8f0;
+}
+
+.container {
+  max-width: var(--container-max-width);
+}
+
+.carousel-item img {
+  height: var(--carousel-img-height);
+  object-fit: cover;
+}
+
+@media (max-width: 576px) {
+  .carousel-item img {
+    height: var(--carousel-img-height-sm);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+  }
+
+  .tab-content {
+    background-color: var(--dark-surface);
+    border-color: var(--dark-border);
+    color: var(--dark-text);
+  }
+}
