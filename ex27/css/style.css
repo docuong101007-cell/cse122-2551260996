@@ -1,0 +1,40 @@
+:root {
+  --card-img-height: 175px;
+  --dark-bg: #0f172a;
+  --dark-surface: #1e293b;
+  --dark-border: #334155;
+  --dark-text: #e2e8f0;
+  --dark-muted: #94a3b8;
+}
+
+.card-img-top {
+  height: var(--card-img-height);
+  object-fit: cover;
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+  }
+
+  .card,
+  .accordion-item,
+  .dialog {
+    background-color: var(--dark-surface);
+    border-color: var(--dark-border);
+    color: var(--dark-text);
+  }
+
+  .card-text.fg-3 {
+    color: var(--dark-muted);
+  }
+}
