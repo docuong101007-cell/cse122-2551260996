@@ -196,25 +196,24 @@ cse122-2551260996/
 └── README.md
 ```
 
-## Installation & Usage
-
-### Installation
+## Installation
 
 1. Clone repository về máy:
    ```bash
    git clone https://github.com/docuong101007-cell/cse122-2551260996.git
    cd cse122-2551260996
    ```
-2. Không cần cài đặt dependency (`npm install` là tùy chọn vì tất cả đều là HTML5/CSS3/JS tĩnh và Bootstrap CDN).
+2. Không bắt buộc cài dependency vì toàn bộ bài tập dùng HTML5/CSS3/JS thuần và Bootstrap CDN. Nếu muốn chạy local static server qua `npx serve`:
+   ```bash
+   npm start
+   ```
 
-### Usage
+## Usage
 
-- **Cách 1 (Mở trực tiếp):** Mở tệp `exNN/index.html` (ví dụ `ex26/index.html`, `ex27/index.html` – `ex30/index.html`) bằng trình duyệt Chrome hoặc Microsoft Edge.
-- **Cách 2 (Live Server / Static Server):** Mở thư mục dự án trong VS Code và chọn **Open with Live Server**, hoặc chạy lệnh:
-  ```bash
-  npm start
-  ```
-  Sau đó truy cập `http://localhost:3000/ex27/` (hoặc `ex28/`, `ex29/`, `ex30/`) trên trình duyệt.
+- **Mở trực tiếp bằng trình duyệt:** Mở tệp `ex26/index.html` (hoặc `ex27/index.html` – `ex30/index.html`) bằng Chrome / Microsoft Edge.
+  - Với **`ex26/index.html`**: điền *Họ và tên*, *Mã sinh viên*, *Email*, chọn *Lớp* và *Kỹ năng yêu thích*, sau đó bấm **Đăng ký ngay** để kiểm tra xác thực Bootstrap 6 và xem kết quả `#ketQua`, hoặc bấm **Nhập lại** để reset form.
+- **Chạy qua Live Server / `npm start`:** Truy cập `http://localhost:3000/ex26/` (hoặc `http://localhost:3000/ex27/` – `http://localhost:3000/ex30/`).
+- **Xem mã nguồn trực tuyến:** [https://github.com/docuong101007-cell/cse122-2551260996](https://github.com/docuong101007-cell/cse122-2551260996)
 
 ## Công nghệ sử dụng
 
@@ -225,6 +224,8 @@ cse122-2551260996/
 
 ## Ảnh chụp giao diện
 
+![Giao diện bài ex26](docs/ex26-screenshot.png)
+
 ![Giao diện bài ex27](docs/ex27-screenshot.png)
 
 ![Giao diện bài ex28](docs/ex28-screenshot.png)
@@ -233,7 +234,7 @@ cse122-2551260996/
 
 ![Giao diện bài ex30](docs/ex30-screenshot.png)
 
-Các ảnh chụp trước đó: `docs/ex26-screenshot.png`, `docs/ex24-screenshot.png`, `docs/ex23-screenshot.png`, `docs/ex22-screenshot.png`, `docs/ex21-screenshot.png`, `docs/ex20-screenshot.png`, `docs/ex19-screenshot.png`, `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
+Các ảnh chụp trước đó: `docs/ex24-screenshot.png`, `docs/ex23-screenshot.png`, `docs/ex22-screenshot.png`, `docs/ex21-screenshot.png`, `docs/ex20-screenshot.png`, `docs/ex19-screenshot.png`, `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
 
 ## Ghi chú
 
