@@ -39,10 +39,16 @@ Mỗi bài nằm trong một thư mục `exNN/` gồm `index.html`, `css/style.c
 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table — Pure CSS, `.plan.hot`) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 5) |
 | `ex26` | Form đăng ký CLB Lập trình Web với Bootstrap 6 (`6.0.0-alpha.2`, `data-bs-validate`) |
+| `ex27` | Trang sản phẩm du lịch với Card, Modal (`<dialog>`) & Accordion (`<details>`) |
+| `ex28` | Trình chiếu ảnh Carousel & Tabs (`carousel-overlay`, `nav-pills`) |
+| `ex29` | Bảng dữ liệu sinh viên & Phân trang (`table-responsive`, `pagination`) |
+| `ex30` | Bảng điều khiển quản trị Admin Dashboard (`sidebar`, KPI cards, `progress-bar`) |
 
-Bài mới nhất là `ex26`: biểu mẫu **Đăng ký Câu lạc bộ Lập trình Web** xây dựng bằng **Bootstrap 6 (`6.0.0-alpha.2`)**
-với hệ thống lưới `row g-5` + `md:col-6`, các lớp mới `.form-field`, `.radio`, `.check`, `.btn-solid`, `.alert.theme-success`,
-xác thực trực tiếp bằng `data-bs-validate` và JavaScript hiển thị kết quả đăng ký ngay trong trang.
+Các bài mới nhất (`ex27`–`ex30`) được xây dựng bằng **Bootstrap 6 (`6.0.0-alpha.2`)** kết hợp CSS tùy chỉnh (`:root` variables, responsive & dark mode):
+- `ex27`: Lưới 3 thẻ điểm đến, hộp thoại chi tiết `<dialog id="md">` (`show.bs.dialog`) và Accordion `<details name="ac">`.
+- `ex28`: Trình chiếu ảnh Carousel `.carousel-overlay` 3 slide kết hợp `nav-pills` và `tab-content`.
+- `ex29`: Bảng kết quả học tập 5 sinh viên với `<thead data-bs-theme="dark">`, huy hiệu trạng thái và thanh phân trang tương tác.
+- `ex30`: Bảng điều khiển Admin Dashboard gồm thanh điều hướng `.sidebar` (`230px`), 4 thẻ thống kê KPI với `.progress-bar.theme-*` và tiến độ theo chương.
 
 ## Cấu trúc thư mục
 
@@ -152,6 +158,24 @@ cse122-2551260996/
 │   │   └── style.css      # .club-card max-width 720px, biến :root và Dark Mode
 │   └── js/
 │       └── script.js      # Xử lý submit/reset và hiển thị thông báo #ketQua
+├── ex27/
+│   ├── index.html         # Trang sản phẩm du lịch (Card, Dialog, Accordion)
+│   ├── css/
+│   │   └── style.css      # Chiều cao ảnh 175px, hover card, :root và Dark Mode
+│   └── images/            # 2-son-doong.jpg, 5-mekong.jpg, 6-phong-nha.jpg
+├── ex28/
+│   ├── index.html         # Trình chiếu ảnh Carousel & Tabs (Bootstrap 6)
+│   ├── css/
+│   │   └── style.css      # .container 900px, ảnh Carousel 360px, responsive & Dark Mode
+│   └── images/            # 1-vinh-ha-long.jpg, 2-son-doong.jpg, 3-thac-ban-gioc.jpg
+├── ex29/
+│   ├── index.html         # Bảng dữ liệu sinh viên & Phân trang
+│   └── css/
+│       └── style.css      # Bố cục bảng, biến :root và Dark Mode
+├── ex30/
+│   ├── index.html         # Bảng điều khiển quản trị Admin Dashboard
+│   └── css/
+│       └── style.css      # .sidebar 230px, .progress 6px, responsive & Dark Mode
 ├── docs/
 │   ├── ex07-screenshot.png
 │   ├── ex08-screenshot.png
@@ -162,33 +186,54 @@ cse122-2551260996/
 │   ├── ex22-screenshot.png
 │   ├── ex23-screenshot.png
 │   ├── ex24-screenshot.png
-│   └── ex26-screenshot.png
+│   ├── ex26-screenshot.png
+│   ├── ex27-screenshot.png
+│   ├── ex28-screenshot.png
+│   ├── ex29-screenshot.png
+│   └── ex30-screenshot.png
 ├── .gitignore
 ├── package.json
 └── README.md
 ```
 
-## Cách chạy dự án
+## Installation & Usage
 
-1. Mở trực tiếp `exNN/index.html` bằng trình duyệt (nhấp đúp hoặc chuột phải → **Open with Chrome**).
-2. Hoặc mở thư mục dự án bằng VS Code, chuột phải vào `exNN/index.html` → **Open with Live Server**.
-3. Không cần cài dependency, không cần bước build; tất cả là HTML/CSS tĩnh.
+### Installation
 
-Ví dụ với bài mới nhất: mở `ex26/index.html`, điền thông tin đăng ký CLB Lập trình Web rồi bấm **Đăng ký ngay** để xem thông báo `#ketQua`, hoặc bấm **Nhập lại** để reset.
+1. Clone repository về máy:
+   ```bash
+   git clone https://github.com/docuong101007-cell/cse122-2551260996.git
+   cd cse122-2551260996
+   ```
+2. Không cần cài đặt dependency (`npm install` là tùy chọn vì tất cả đều là HTML5/CSS3/JS tĩnh và Bootstrap CDN).
+
+### Usage
+
+- **Cách 1 (Mở trực tiếp):** Mở tệp `exNN/index.html` (ví dụ `ex26/index.html`, `ex27/index.html` – `ex30/index.html`) bằng trình duyệt Chrome hoặc Microsoft Edge.
+- **Cách 2 (Live Server / Static Server):** Mở thư mục dự án trong VS Code và chọn **Open with Live Server**, hoặc chạy lệnh:
+  ```bash
+  npm start
+  ```
+  Sau đó truy cập `http://localhost:3000/ex27/` (hoặc `ex28/`, `ex29/`, `ex30/`) trên trình duyệt.
 
 ## Công nghệ sử dụng
 
-- **HTML5** ngữ nghĩa: `article`, `header`, `nav`, `main`, `section`, `h1`, `h2`, `ul`, `li`.
-- **CSS3**: biến `:root`, CSS Grid, Flexbox, `float` định vị ảnh, media query cho responsive,
-  `scroll-behavior: smooth` cho liên kết neo.
-- **JavaScript (ES6+):** `Date`, `Intl.DateTimeFormat('vi-VN')`, xử lý sự kiện `submit` và `event.preventDefault()` ở bài `ex12`.
-- **Bootstrap 5.3.3** (CDN) ở bài `ex25`.
+- **HTML5** ngữ nghĩa: `article`, `header`, `nav`, `main`, `section`, `aside`, `figure`, `dialog`, `details`.
+- **CSS3**: biến `:root`, CSS Grid (`grid-template-areas`), Flexbox, `transition`, media query cho responsive và `@media (prefers-color-scheme: dark)`.
+- **JavaScript (ES6+):** thao tác DOM, `Date`, `Intl.DateTimeFormat('vi-VN')`, form validation và sự kiện Bootstrap 6 (`show.bs.dialog`).
+- **Bootstrap 6 (`6.0.0-alpha.2` CDN)** ở các bài `ex26`–`ex30` (và Bootstrap 5.3.3 ở `ex25`).
 
 ## Ảnh chụp giao diện
 
-![Giao diện bài ex26](docs/ex26-screenshot.png)
+![Giao diện bài ex27](docs/ex27-screenshot.png)
 
-Các ảnh chụp trước đó: `docs/ex24-screenshot.png`, `docs/ex23-screenshot.png`, `docs/ex22-screenshot.png`, `docs/ex21-screenshot.png`, `docs/ex20-screenshot.png`, `docs/ex19-screenshot.png`, `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
+![Giao diện bài ex28](docs/ex28-screenshot.png)
+
+![Giao diện bài ex29](docs/ex29-screenshot.png)
+
+![Giao diện bài ex30](docs/ex30-screenshot.png)
+
+Các ảnh chụp trước đó: `docs/ex26-screenshot.png`, `docs/ex24-screenshot.png`, `docs/ex23-screenshot.png`, `docs/ex22-screenshot.png`, `docs/ex21-screenshot.png`, `docs/ex20-screenshot.png`, `docs/ex19-screenshot.png`, `docs/ex18-screenshot.png`, `docs/ex08-screenshot.png`, `docs/ex07-screenshot.png`.
 
 ## Ghi chú
 
