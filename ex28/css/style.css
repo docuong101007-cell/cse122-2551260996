@@ -17,6 +17,12 @@
   object-fit: cover;
 }
 
+@media (max-width: 768px) {
+  .tab-content {
+    padding: 1rem;
+  }
+}
+
 @media (max-width: 576px) {
   .carousel-item img {
     height: var(--carousel-img-height-sm);
