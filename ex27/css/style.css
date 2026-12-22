@@ -20,6 +20,27 @@
   transform: translateY(-4px);
 }
 
+@media (max-width: 768px) {
+  .card-img-top {
+    height: 195px;
+  }
+
+  .accordion-header {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  body.bg-1 {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .card-img-top {
+    height: 175px;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   body.bg-1 {
     background-color: var(--dark-bg);
