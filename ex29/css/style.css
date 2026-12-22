@@ -20,6 +20,16 @@
   font-weight: 600;
 }
 
+@media (max-width: 768px) {
+  .card-body {
+    padding: 1rem;
+  }
+
+  .table {
+    font-size: 14px;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   body.bg-1 {
     background-color: var(--dark-bg);
