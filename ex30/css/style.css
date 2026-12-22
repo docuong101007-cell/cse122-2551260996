@@ -31,6 +31,12 @@
   }
 }
 
+@media (max-width: 576px) {
+  main.col {
+    padding: 1rem;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   body.bg-1 {
     background-color: var(--dark-bg);
