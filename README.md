@@ -161,21 +161,25 @@ cse122-2551260996/
 ├── ex27/
 │   ├── index.html         # Trang sản phẩm du lịch (Card, Dialog, Accordion)
 │   ├── css/
-│   │   └── style.css      # Chiều cao ảnh 175px, hover card, :root và Dark Mode
+│   │   └── style.css      # Chiều cao ảnh 175px, @media responsive, hover, :root & Dark Mode
+│   ├── js/
+│   │   └── script.js      # Xử lý sự kiện show.bs.dialog cập nhật nội dung hộp thoại
 │   └── images/            # 2-son-doong.jpg, 5-mekong.jpg, 6-phong-nha.jpg
 ├── ex28/
 │   ├── index.html         # Trình chiếu ảnh Carousel & Tabs (Bootstrap 6)
 │   ├── css/
-│   │   └── style.css      # .container 900px, ảnh Carousel 360px, responsive & Dark Mode
+│   │   └── style.css      # .container 900px, ảnh Carousel 360px, @media & Dark Mode
 │   └── images/            # 1-vinh-ha-long.jpg, 2-son-doong.jpg, 3-thac-ban-gioc.jpg
 ├── ex29/
 │   ├── index.html         # Bảng dữ liệu sinh viên & Phân trang
-│   └── css/
-│       └── style.css      # Bố cục bảng, biến :root và Dark Mode
+│   ├── css/
+│   │   └── style.css      # Bố cục bảng, @media responsive, biến :root và Dark Mode
+│   └── js/
+│       └── script.js      # Xử lý chuyển trạng thái .active thanh phân trang
 ├── ex30/
 │   ├── index.html         # Bảng điều khiển quản trị Admin Dashboard
 │   └── css/
-│       └── style.css      # .sidebar 230px, .progress 6px, responsive & Dark Mode
+│       └── style.css      # .sidebar 230px, .progress 6px, @media & Dark Mode
 ├── docs/
 │   ├── ex07-screenshot.png
 │   ├── ex08-screenshot.png
@@ -210,9 +214,13 @@ cse122-2551260996/
 
 ## Usage
 
-- **Mở trực tiếp bằng trình duyệt:** Mở tệp `ex26/index.html` (hoặc `ex27/index.html` – `ex30/index.html`) bằng Chrome / Microsoft Edge.
-  - Với **`ex26/index.html`**: điền *Họ và tên*, *Mã sinh viên*, *Email*, chọn *Lớp* và *Kỹ năng yêu thích*, sau đó bấm **Đăng ký ngay** để kiểm tra xác thực Bootstrap 6 và xem kết quả `#ketQua`, hoặc bấm **Nhập lại** để reset form.
-- **Chạy qua Live Server / `npm start`:** Truy cập `http://localhost:3000/ex26/` (hoặc `http://localhost:3000/ex27/` – `http://localhost:3000/ex30/`).
+- **Mở trực tiếp bằng trình duyệt:**
+  - `ex26/index.html`: Form đăng ký CLB Lập trình Web (điền thông tin và bấm **Đăng ký ngay** để xem `#ketQua`).
+  - `ex27/index.html`: Trang sản phẩm du lịch (bấm **Chi tiết** để mở `<dialog>`, bấm tiêu đề Accordion để đóng/mở).
+  - `ex28/index.html`: Trình chiếu ảnh Carousel 3 slide và chuyển tab **Giới thiệu / Lịch trình / Chi phí**.
+  - `ex29/index.html`: Bảng kết quả học tập 5 sinh viên kèm thanh phân trang tương tác.
+  - `ex30/index.html`: Giao diện quản trị Admin Dashboard gồm sidebar, 4 thẻ KPI và tiến độ theo chương.
+- **Chạy qua Live Server / `npm start`:** Truy cập `http://localhost:3000/ex27/` (hoặc `ex26/`, `ex28/`, `ex29/`, `ex30/`).
 - **Xem mã nguồn trực tuyến:** [https://github.com/docuong101007-cell/cse122-2551260996](https://github.com/docuong101007-cell/cse122-2551260996)
 
 ## Công nghệ sử dụng
